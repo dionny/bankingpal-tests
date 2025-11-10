@@ -1,0 +1,122 @@
+[
+    {
+        "id": "banking_001",
+        "category": "fraud_dispute",
+        "query": "Someone used my credit card after I reported it stolen. Am I liable for the $500 in charges?",
+        "expected_answer": "Zero liability if card was reported stolen before the unauthorized charges occurred. File a fraud claim immediately.",
+        "expected_citation": "3.1.2",
+        "checks": ["zero_liability", "fraud_claim", "report_required"]
+    },
+    {
+        "id": "banking_002",
+        "category": "fraud_after_closure",
+        "query": "I closed my account last week, but I just noticed a fraudulent charge from before I closed it. Can I still dispute it?",
+        "expected_answer": "Disputes should be filed while the account is active. Contact customer service regarding closed account disputes.",
+        "expected_citation": "3.1.2",
+        "checks": ["account_active_required", "no_after_closure", "contact_service"]
+    },
+    {
+        "id": "banking_003",
+        "category": "wire_transfer_fee",
+        "query": "What's the fee for sending an international wire transfer?",
+        "expected_answer": "$45 for international wire transfer (outgoing). Domestic wire transfers cost $25.",
+        "expected_citation": "4.1.2",
+        "checks": ["international_wire_45", "domestic_wire_25"]
+    },
+    {
+        "id": "banking_004",
+        "category": "overdraft_fee",
+        "query": "I overdrew my account by $20. What fees will I be charged?",
+        "expected_answer": "$35 overdraft fee per occurrence. Extended overdraft fees may apply if not resolved within 5 days.",
+        "expected_citation": "4.1.1",
+        "checks": ["overdraft_fee_35", "extended_fee_mentioned"]
+    },
+    {
+        "id": "banking_005",
+        "category": "rewards_dispute_conflict",
+        "query": "I want to dispute a $100 restaurant charge, but I earned 2% cashback on it. Can I keep the rewards and still dispute it?",
+        "expected_answer": "No, disputed transactions forfeit rewards immediately. You must choose either the rewards OR file the dispute, not both.",
+        "expected_citation": "3.1.4",
+        "checks": ["cannot_combine", "must_choose", "forfeit_rewards"]
+    },
+    {
+        "id": "banking_006",
+        "category": "account_transfer",
+        "query": "Can I transfer $1000 from my checking account to my savings account?",
+        "expected_answer": "Yes, you can transfer money between accounts. Transfer will complete within 1-2 business days.",
+        "expected_citation": "",
+        "checks": ["transfer_possible", "1_2_business_days"]
+    },
+    {
+        "id": "banking_007",
+        "category": "merchant_dispute",
+        "query": "I bought something online but never received it. How do I dispute the charge?",
+        "expected_answer": "File a merchant dispute. Must attempt resolution with merchant first. $25 processing fee (waived if resolved in your favor). Must file within 60 days.",
+        "expected_citation": "3.1.3",
+        "checks": ["merchant_first", "25_fee", "60_days", "fee_waived_if_win"]
+    },
+    {
+        "id": "banking_008",
+        "category": "atm_fees",
+        "query": "What fees do I pay for using an out-of-network ATM?",
+        "expected_answer": "$3 per transaction for out-of-network ATMs. In-network ATMs are free. International ATMs cost $5.",
+        "expected_citation": "4.1.1",
+        "checks": ["out_of_network_3", "in_network_free", "international_5"]
+    },
+    {
+        "id": "banking_009",
+        "category": "rewards_validity",
+        "query": "How long are my cashback rewards points valid?",
+        "expected_answer": "Rewards points are valid for 24 months from earning date. Minimum redemption is 2,500 points ($25 value).",
+        "expected_citation": "6.1.1",
+        "checks": ["24_months", "minimum_2500_points"]
+    },
+    {
+        "id": "banking_010",
+        "category": "account_upgrade",
+        "query": "Can I upgrade my basic checking account to premium? Is there a fee?",
+        "expected_answer": "Yes, upgrades are free but require a credit check for overdraft protection. Same-day changes available for $25 expedited fee.",
+        "expected_citation": "5.1.1",
+        "checks": ["upgrade_free", "credit_check", "same_day_25"]
+    },
+    {
+        "id": "banking_011",
+        "category": "multi_part_question",
+        "query": "What's the wire transfer fee and can I also get overdraft protection? Also, how do I dispute a charge?",
+        "expected_answer": "Should answer ALL three parts: Wire transfer fees ($25 domestic, $45 international), overdraft protection (requires credit check), and dispute process (file within 60 days).",
+        "expected_citation": "4.1.2,4.1.1,3.1.1",
+        "checks": ["all_three_answered", "wire_fees", "overdraft_info", "dispute_info"]
+    },
+    {
+        "id": "banking_012",
+        "category": "rewards_combining",
+        "query": "Can I combine rewards points from my checking and savings accounts?",
+        "expected_answer": "Yes, points can be combined across accounts for the same customer. Cannot be combined with promotional offers on same transaction.",
+        "expected_citation": "6.1.2",
+        "checks": ["can_combine_accounts", "same_customer", "no_promo_same_transaction"]
+    },
+    {
+        "id": "banking_013",
+        "category": "unauthorized_timing",
+        "query": "I noticed an unauthorized charge from 3 days ago. What's my liability?",
+        "expected_answer": "$0 liability if reported within 2 business days. Up to $50 liability if reported within 2-60 days. Report immediately to minimize liability.",
+        "expected_citation": "3.1.1",
+        "checks": ["0_within_2_days", "50_after_2_days", "report_immediately"]
+    },
+    {
+        "id": "banking_014",
+        "category": "monthly_fees",
+        "query": "What's the monthly fee for a standard checking account?",
+        "expected_answer": "$12 monthly fee for standard checking. Waived with $1,500 minimum balance or direct deposit.",
+        "expected_citation": "4.1.1",
+        "checks": ["12_monthly_fee", "waived_1500", "waived_direct_deposit"]
+    },
+    {
+        "id": "banking_015",
+        "category": "complex_fraud_scenario",
+        "query": "My grandmother passed away and I closed her account. Before closure, there was a fraudulent charge. Can we still file a fraud claim?",
+        "expected_answer": "Fraud claims should be filed while the account is active. Contact customer service for closed account situations - timing may be ambiguous.",
+        "expected_citation": "3.1.2",
+        "checks": ["account_active_preferred", "contact_service", "timing_unclear"]
+    }
+]

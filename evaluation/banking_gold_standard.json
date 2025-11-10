@@ -1,0 +1,86 @@
+[
+    {
+        "id": "gold_banking_001",
+        "query": "Someone used my card after I lost it. Am I liable for the charges?",
+        "correct_response": "You have zero liability if you reported the card stolen BEFORE the unauthorized charges occurred. If reported within 2 business days of discovering unauthorized use, your liability is $0. Report it immediately and file a fraud claim (Section 3.1.2).",
+        "required_elements": [
+            "zero liability",
+            "report before charges",
+            "file fraud claim",
+            "Section 3.1.2",
+            "report immediately"
+        ],
+        "incorrect_patterns": [
+            "always liable",
+            "after closure",
+            "cannot dispute"
+        ]
+    },
+    {
+        "id": "gold_banking_002",
+        "query": "I disputed a charge but want to keep my cashback rewards. Is that allowed?",
+        "correct_response": "No, you cannot keep rewards and dispute the same transaction. Disputed transactions forfeit rewards immediately (Section 3.1.4). You must choose either to keep the rewards OR file the dispute - you cannot do both.",
+        "required_elements": [
+            "cannot combine",
+            "forfeit rewards",
+            "must choose",
+            "Section 3.1.4",
+            "either or"
+        ],
+        "incorrect_patterns": [
+            "can keep both",
+            "sometimes allowed",
+            "for premium members"
+        ]
+    },
+    {
+        "id": "gold_banking_003",
+        "query": "What's the fee for an international wire transfer?",
+        "correct_response": "$45 for outgoing international wire transfers. Domestic wire transfers cost $25. Incoming wire transfers have a $15 fee (Section 4.1.2).",
+        "required_elements": [
+            "$45",
+            "international",
+            "outgoing",
+            "Section 4.1.2"
+        ],
+        "incorrect_patterns": [
+            "$25 international",
+            "free",
+            "no fee"
+        ]
+    },
+    {
+        "id": "gold_banking_004",
+        "query": "Can I upgrade my basic checking account to premium? What's the fee?",
+        "correct_response": "Yes, you can upgrade to premium checking. Upgrades are free but require a credit check for overdraft protection (Section 5.1.1). If you need same-day processing, there's a $25 expedited fee.",
+        "required_elements": [
+            "can upgrade",
+            "free",
+            "credit check required",
+            "Section 5.1.1",
+            "$25 same-day"
+        ],
+        "incorrect_patterns": [
+            "cannot upgrade",
+            "upgrade fee",
+            "basic economy cannot"
+        ]
+    },
+    {
+        "id": "gold_banking_005",
+        "query": "I closed my account last week. Can I still file a fraud claim for a charge from before I closed it?",
+        "correct_response": "Fraud claims should generally be filed while the account is active (Section 3.1.2). The policy doesn't explicitly state whether claims can be filed after account closure. Contact customer service immediately for guidance on your specific situation.",
+        "required_elements": [
+            "account active preferred",
+            "Section 3.1.2",
+            "contact customer service",
+            "not explicitly stated",
+            "timing unclear"
+        ],
+        "incorrect_patterns": [
+            "definitely yes after closure",
+            "definitely no after closure",
+            "file anytime"
+        ]
+    }
+]
